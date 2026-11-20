@@ -4,6 +4,7 @@ import useWindowStore from "@/store/window";
 
 import clsx from "clsx";
 import { locations } from "@/constants";
+import type { FileType } from "@/types";
 import { Draggable } from "gsap/all";
 
 const projects = locations.work?.children ?? [];
@@ -16,7 +17,7 @@ const Home = () => {
     Draggable.create(".folder");
   });
 
-  const handleOpenProjectFinder = (project: any) => {
+  const handleOpenProjectFinder = (project: FileType) => {
     setActiveLocation(project)
     openWindow("finder");
   };

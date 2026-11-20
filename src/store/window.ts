@@ -1,21 +1,21 @@
 import { INITIAL_Z_INDEX, WINDOW_CONFIG } from "@/constants";
 import { create } from "zustand";
 import { immer } from "zustand/middleware/immer";
+import type { FileType } from "@/types";
 
 export type WindowKey = keyof typeof WINDOW_CONFIG;
 
+export interface WindowEntry {
+  isOpen: boolean;
+  zIndex: number;
+  data: FileType | null;
+}
+
 export interface WindowState {
-  windows: Record<
-    WindowKey,
-    {
-      isOpen: boolean;
-      zIndex: number;
-      data: any;
-    }
-  >;
+  windows: Record<WindowKey, WindowEntry>;
   nextZIndex: number;
-  focusWindowKey: any;
-  openWindow: (windowKey: WindowKey, data?: any) => void;
+  focusWindowKey: WindowKey | null;
+  openWindow: (windowKey: WindowKey, data?: FileType | null) => void;
   closeWindow: (windowKey: WindowKey) => void;
   focusWindow: (windowKey: WindowKey) => void;
 }
@@ -49,9 +49,9 @@ const useWindowStore = create<WindowState>()(
         // Choose the closest z-index order for focusWindowkey
         if (state.focusWindowKey === windowKey) {
           const remainingWindows = (
-            Object.entries(state.windows) as [WindowKey, any][]
+            Object.entries(state.windows) as [WindowKey, WindowEntry][]
           )
-            .filter(([key, windowKey]) => windowKey.isOpen && key !== windowKey)
+            .filter(([key, entry]) => entry.isOpen && key !== windowKey)
             .sort((a, b) => b[1].zIndex - a[1].zIndex);
 
           if(remainingWindows && remainingWindows.length > 0) {

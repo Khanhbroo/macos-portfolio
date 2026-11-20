@@ -1,12 +1,15 @@
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, type ComponentType } from "react";
 import { useGSAP } from "@gsap/react";
 import useWindowStore, { type WindowKey } from "@/store/window";
 
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
 
-const WindowWrapper = (Component: any, windowKey: WindowKey) => {
-  const Wrapped = (props: any) => {
+const WindowWrapper = <P extends object>(
+  Component: ComponentType<P>,
+  windowKey: WindowKey,
+) => {
+  const Wrapped = (props: P) => {
     const { focusWindow, windows, closeWindow, focusWindowKey } =
       useWindowStore();
     const { isOpen, zIndex } = windows[windowKey];
@@ -50,7 +53,7 @@ const WindowWrapper = (Component: any, windowKey: WindowKey) => {
 
       if (!element) return;
 
-      const handleKeyDown = (event: any) => {
+      const handleKeyDown = (event: KeyboardEvent) => {
         if (event.key === "Escape" && focusWindowKey === windowKey) {
           closeWindow(windowKey);
         }
@@ -61,7 +64,7 @@ const WindowWrapper = (Component: any, windowKey: WindowKey) => {
       return () => {
         window.removeEventListener("keydown", handleKeyDown);
       };
-    }, [focusWindowKey]);
+    }, [focusWindowKey, closeWindow]);
 
     return (
       <section id={windowKey} ref={ref} style={{ zIndex }} className="absolute">
