@@ -1,4 +1,9 @@
 # 💻 MacOS Portfolio
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Khanhbroo/macos-portfolio/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/Khanhbroo/macos-portfolio/actions/workflows/ci.yml)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
 **“Experience my professional world through a desktop interface.”**
 
 A premium personal portfolio website designed to simulate the macOS operating system. This project focuses on high-end user experience, featuring draggable windows, advanced animation transitions, and complex state management to create a seamless "Cinematic Web" experience.
@@ -18,10 +23,10 @@ A premium personal portfolio website designed to simulate the macOS operating sy
 
 | Technology | Description |
 |------------|-------------|
-| **Next.js** | Utilizing App Router & Server Components for optimized performance and SEO. |
+| **React 19 + Vite** | Single page app built with React 19 and bundled by Vite for instant dev server start and fast production builds. |
 | **GSAP** | The "soul" of the cinematic experience—handling high-performance window transitions, scroll effects, and micro-interactions. |
-| **Zustand** | Lightweight and powerful state management for the Window store (handling open/focus states) and Location store (file system navigation). |
-| **Tailwind CSS** | Crafting a pixel-perfect macOS aesthetic with Glassmorphism UI and fluid responsive layouts. |
+| **Zustand + Immer** | Lightweight state management with immutable updates for the Window store (open, focus and z-index state) and the Location store (file system navigation). |
+| **Tailwind CSS v4** | Crafting a pixel-perfect macOS aesthetic with Glassmorphism UI and fluid responsive layouts. |
 | **TypeScript** | Ensuring a robust, type-safe codebase with strict interfaces for props and Higher-Order Components (HOCs). |
 | **Lucide React** | Beautiful, consistent iconography for the desktop environment. |
 | **React-PDF** | Integrated PDF viewer for a seamless, interactive resume experience. |
@@ -35,7 +40,7 @@ The project follows a modular architecture designed for scalability and maintain
 ```
 macos-portfolio/
 ├── src/
-│   ├── components/    # Core UI elements (Dock, Navbar, WindowControls)
+│   ├── components/    # Core UI elements (Dock, Navbar, Home, Welcome, WindowControls)
 │   ├── constants/     # Configuration for windows and file system data
 │   ├── hoc/           # Higher-Order Components
 │   │   └── WindowWrapper.tsx 👈 The "Heart": Manages dragging, z-index, and focus logic
@@ -45,6 +50,9 @@ macos-portfolio/
 │   ├── types/         # Global TypeScript definitions
 │   └── windows/       # Individual window implementations (Safari, Finder, Terminal, etc.)
 ├── public/            # Static assets (Wallpapers, App Icons)
+├── .github/workflows/ # CI: lint and production build
+├── eslint.config.js   # ESLint flat config (typescript-eslint, react-hooks)
+├── vite.config.ts     # Vite + React + Tailwind v4 plugins
 └── README.md
 ```
 
@@ -81,6 +89,7 @@ cd macos-portfolio
 ```
 
 ### 2. Install dependencies
+Requires Node.js 20 or newer.
 ```bash
 npm install
 ```
@@ -88,6 +97,13 @@ npm install
 ### 3. Run the application locally
 ```bash
 npm run dev
+```
+
+### 4. Other scripts
+```bash
+npm run lint      # ESLint
+npm run build     # Type check with tsc, then production build with Vite
+npm run preview   # Serve the production build locally
 ```
 
 ---
