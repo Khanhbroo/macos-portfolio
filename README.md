@@ -8,7 +8,7 @@ A premium personal portfolio website designed to simulate the macOS operating sy
 ## 🚀 Live Demo & Performance
 
 ### 🔗 Live Demo
-[https://macos-portfolio-ochre.vercel.app/](https://macos-portfolio-ochre.vercel.app/)
+[https://macos-portfolio-khanhbroo.vercel.app](https://macos-portfolio-khanhbroo.vercel.app)
 
 > 💡 **Pro Tip:** This project uses high-performance GSAP animations. For the best experience, please use a modern browser (Chrome, Safari, or Edge) and ensure hardware acceleration is enabled.
 
@@ -92,11 +92,14 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
+## 📸 Interface & Live Experience
 
 <div align="center">
-  <img width="800" alt="image" src="https://github.com/user-attachments/assets/f853d9ee-1287-4ef4-b088-889d1e28a916" />
-  <img  width="800" alt="image" src="https://github.com/user-attachments/assets/1ebdbab6-3ff2-47f0-a9cd-6ca44eea3cc5" />
+
+[![Interactive macOS Desktop](https://img.shields.io/badge/Open-Interactive_macOS_Desktop-10b981?style=for-the-badge&logo=safari&logoColor=white)](https://macos-portfolio-khanhbroo.vercel.app)
+
+*Explore the draggable multi-window desktop interface, UNIX terminal simulator, and interactive project finder live in your browser.*
+
 </div>
 
 ---
@@ -110,18 +113,16 @@ npm run dev
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Author & Engineering Profile
 
-### ✨ **MacOS Portfolio — Developed by Khanh Doan (Khanhbroo)**
-**Full-stack Software Engineer**  
-Built with ❤️ and a passion for creating "Cinematic" web experiences.
-
-- 💡 Specializing in React, Next.js, and high-end animations.
-- 🚀 Always pushing the boundaries of what's possible on the web.
-- ⭐ If you like this project, please give it a **star on GitHub**!
+**Nguyen Quoc Khanh (KhanhBro)**  
+*Senior Full-Stack Software Engineer & Creative UI Architect*  
+- **GitHub**: [@Khanhbroo](https://github.com/Khanhbroo)  
+- **Live Demo**: [https://macos-portfolio-khanhbroo.vercel.app](https://macos-portfolio-khanhbroo.vercel.app)  
+- **Email**: [khanhmathias532211@gmail.com](mailto:khanhmathias532211@gmail.com)  
 
 ---
 
-## ⭐ Support  
-**Feel free to fork, contribute, or use this project as inspiration for your own portfolio.**  
-Your support means a lot! ⭐
+## 📄 License & Support
+
+This project is open-source and available under the [MIT License](LICENSE). Feel free to fork, explore, and draw inspiration for creative web interfaces! ⭐
