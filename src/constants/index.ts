@@ -367,6 +367,58 @@ const WORK_LOCATION = {
         },
       ],
     },
+
+    // Project 4
+    {
+      id: 8,
+      name: "FashionWekk Streetwear Atelier",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-52 left-5",
+      windowPosition: "top-[52vh] right-10",
+      children: [
+        {
+          id: 1,
+          name: "FashionWekk Project.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "A full-stack 3D cartoon pop-art streetwear storefront featuring an interactive 4-slot Mascot Dress-Up Studio and GSAP micro-animations.",
+            "Built with React 19, TypeScript 5.7, Vite, Tailwind CSS v4, Zustand, Express, MongoDB Atlas, Stripe payments, and Cloudinary CDN.",
+            "Backed by Zod validation, Helmet security headers, rate limiting, Docker Compose, GitHub Actions CI, and 55 passing Vitest tests.",
+          ],
+        },
+        {
+          id: 2,
+          name: "fashion-wekk.vercel.app",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://fashion-wekk.vercel.app/collections/khanhbro-drip",
+          position: "top-10 right-20",
+        },
+        {
+          id: 4,
+          name: "fashionwekk.jpg",
+          icon: "/images/image.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-80",
+          imageUrl: "/images/project-4.jpg",
+        },
+        {
+          id: 5,
+          name: "github.com/FashionWekk",
+          icon: "/images/plain.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://github.com/Khanhbroo/FashionWekk",
+          position: "top-60 right-20",
+        },
+      ],
+    },
   ],
 } as FileType;
 
