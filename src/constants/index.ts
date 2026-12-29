@@ -268,7 +268,7 @@ const WORK_LOCATION = {
       name: "Web3 Crowdfunding Campaign",
       icon: "/images/folder.png",
       kind: "folder",
-      position: "top-52 right-80",
+      position: "top-52 left-80",
       windowPosition: "top-[20vh] right-7",
       children: [
         {
