@@ -396,7 +396,7 @@ const WORK_LOCATION = {
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://fashion-wekk.vercel.app/collections/khanhbro-drip",
+          href: "https://fashion-wekk.vercel.app/",
           position: "top-10 right-20",
         },
         {
